@@ -648,7 +648,7 @@ class AudioSnippet:
             
             # MFCC features
             if n_mfcc > 0:
-                y_pre = librosa.effects.preemphasis(self.audio, coef=preemp_coef)
+                y_pre = librosa.effects.preemphasis(event_audio, coef=preemp_coef)
                 
                 mfcc = librosa.feature.mfcc(
                     y=y_pre,
